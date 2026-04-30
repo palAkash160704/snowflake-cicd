@@ -1,1 +1,6 @@
+CREATE TABLE IF NOT EXISTS DEV_DB.DEV_SCHEMA.cicd_test (
+    id INT,
+    name STRING
+);
 
+INSERT INTO DEV_DB.DEV_SCHEMA.cicd_test VALUES (2, 'From_GitHub');
